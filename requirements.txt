@@ -1,0 +1,11 @@
+# Direct dependencies for beam-pipeline-toolkit.
+# Exact installed versions (transitive included) are pinned in requirements.lock.txt.
+
+apache-beam[gcp]==2.74.0
+google-auth==2.55.1
+requests==2.34.2
+pytest==9.1.1
+# PEP 517 build frontend -- required by setuptools' `sdist` command, which
+# DataflowRunner shells out to via setup.py when staging setup_file for
+# workers (see beam_pipeline_toolkit/pipeline/main.py::run_cloud).
+build==1.3.0

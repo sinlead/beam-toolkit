@@ -1,0 +1,13 @@
+[project]
+name = "beam-pipeline-toolkit"
+version = "0.1.0"
+description = "A reusable Apache Beam pipeline framework: generic parse/validate/aggregate/sink wiring, a Dataflow control-plane API, an opt-in execution-log/stage-timing/Cloud-Logging layer, and a safety layer -- no demo, no one-off business logic."
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.setuptools]
+py-modules = []
