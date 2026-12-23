@@ -16,7 +16,7 @@ cffi==2.1.0
 charset-normalizer==3.4.9
 cloud-sql-python-connector==1.20.4
 colorama==0.4.6
-cryptography==47.0.0
+cryptography==50.0.0
 distro==1.9.0
 dnspython==2.8.0
 docstring_parser==0.18.0
